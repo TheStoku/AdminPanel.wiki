@@ -1,4 +1,3 @@
-Features
 Time & Weather:
 - time lock
 - weather lock
